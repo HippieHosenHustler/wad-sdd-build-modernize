@@ -4,83 +4,119 @@
     "name": "Classic Yellow",
     "category": "Classic",
     "priceCents": 999,
-    "tagline": "The timeless original. Accept no substitutes."
+    "tagline": "The timeless original. Accept no substitutes.",
+    "longDescription": "The duck that started it all. Moulded from the finest bath-grade rubber and painted a yellow so confident it borders on smug, the Classic Yellow has floated through more bath times than any duck alive. It asks for nothing and judges nobody. A quiet companion for loud thoughts.",
+    "personalityTraits": ["Dependable", "Unbothered", "Quietly iconic"],
+    "stock": 42
   },
   {
     "id": "classic-giant",
     "name": "Big Bertha",
     "category": "Classic",
     "priceCents": 4999,
-    "tagline": "A duck so large it has its own gravitational pull."
+    "tagline": "A duck so large it has its own gravitational pull.",
+    "longDescription": "Big Bertha does not share your bath — you share hers. At nearly a third of a metre from beak to tail, she displaces enough water to concern the neighbours below. Owners report a strange calm in her presence, possibly awe, possibly the early stages of being pulled into orbit.",
+    "personalityTraits": ["Imposing", "Serene", "Slightly gravitational"],
+    "stock": 4
   },
   {
     "id": "classic-mini",
     "name": "Mini Quack",
     "category": "Classic",
     "priceCents": 499,
-    "tagline": "Pocket-sized moral support."
+    "tagline": "Pocket-sized moral support.",
+    "longDescription": "When life is too big, Mini Quack is exactly small enough. It fits in a coat pocket, a pencil case, or the palm of a clenched, anxious hand. It has seen job interviews, first dates and difficult phone calls, and it has squeaked through every one of them.",
+    "personalityTraits": ["Portable", "Encouraging", "Tiny but present"],
+    "stock": 3
   },
   {
     "id": "pirate-pete",
     "name": "Pirate Pete",
     "category": "Adventure",
     "priceCents": 1899,
-    "tagline": "Sails the seven bathtubs in search of soap doubloons."
+    "tagline": "Sails the seven bathtubs in search of soap doubloons.",
+    "longDescription": "Pirate Pete lost his leg to a particularly aggressive loofah and has never forgiven the shipping industry. He wears his eyepatch on whichever eye is losing, and his treasure map always leads to the drain. Adventure is not a destination for Pete. It is a leak.",
+    "personalityTraits": ["Swashbuckling", "Vengeful", "Directionally optimistic"],
+    "stock": 0
   },
   {
     "id": "astro-duck",
     "name": "Astro Duck",
     "category": "Adventure",
     "priceCents": 2499,
-    "tagline": "One small paddle for duck, one giant splash for duckkind."
+    "tagline": "One small paddle for duck, one giant splash for duckkind.",
+    "longDescription": "Certified for zero-gravity bathing and equipped with a helmet that fogs at the slightest emotion, Astro Duck has gazed upon the vast porcelain cosmos and found it good. It floats a little higher than other ducks, as if still reaching for a bathtub beyond the stars.",
+    "personalityTraits": ["Visionary", "Weightless", "Prone to fogging up"],
+    "stock": 12
   },
   {
     "id": "deep-sea-diva",
     "name": "Deep Sea Diva",
     "category": "Adventure",
     "priceCents": 2199,
-    "tagline": "Certified for depths of up to one full bathtub."
+    "tagline": "Certified for depths of up to one full bathtub.",
+    "longDescription": "The Deep Sea Diva descends where lesser ducks dare not float, plumbing the murky depths just below the waterline. She has met the plughole and lived. Fitted with a dramatic anglerfish lantern that does not actually light up, she brings glamour to the abyss.",
+    "personalityTraits": ["Fearless", "Theatrical", "Pressure-tested"],
+    "stock": 2
   },
   {
     "id": "debug-duck",
     "name": "Debug Duck",
     "category": "Professions",
     "priceCents": 1337,
-    "tagline": "Listens to your code problems. Judges silently."
+    "tagline": "Listens to your code problems. Judges silently.",
+    "longDescription": "Explain your bug to the Debug Duck, out loud, line by line, and somewhere around the third sentence you will realise what you did wrong. The duck knew all along. The duck always knows. It will not tell you, because that is not how rubber duck debugging works, and the duck respects the process.",
+    "personalityTraits": ["Patient", "Perceptive", "Infuriatingly silent"],
+    "stock": 15
   },
   {
     "id": "doctor-mallard",
     "name": "Doctor Mallard",
     "category": "Professions",
     "priceCents": 1599,
-    "tagline": "Prescribes two bubble baths daily."
+    "tagline": "Prescribes two bubble baths daily.",
+    "longDescription": "Board-certified in the field of Feeling A Bit Better, Doctor Mallard takes your temperature with a stern glance and prescribes rest, warmth, and an unreasonable number of bubbles. House calls are limited to the bathroom. His bedside manner is damp but sincere.",
+    "personalityTraits": ["Reassuring", "Meticulous", "Bubble-forward"],
+    "stock": 7
   },
   {
     "id": "chef-canard",
     "name": "Chef Canard",
     "category": "Professions",
     "priceCents": 1499,
-    "tagline": "His soup is famously all broth, no duck."
+    "tagline": "His soup is famously all broth, no duck.",
+    "longDescription": "Trained in the great bathhouse kitchens of the continent, Chef Canard insists that bath water is merely stock that has not yet believed in itself. He seasons with soap, garnishes with foam, and refuses to explain the recipe. Diners leave clean, if not fed.",
+    "personalityTraits": ["Passionate", "Secretive", "All broth"],
+    "stock": 1
   },
   {
     "id": "santa-quacks",
     "name": "Santa Quacks",
     "category": "Seasonal",
     "priceCents": 1799,
-    "tagline": "He knows when you've been bathing."
+    "tagline": "He knows when you've been bathing.",
+    "longDescription": "He sees you when you're soaking. He knows when you're a-scrubbed. Santa Quacks keeps a list of every bath you skipped and checks it, unsettlingly, twice. Bring him out each December and he will fill your tub with the warm dread of accountability and the faint smell of peppermint.",
+    "personalityTraits": ["Jolly", "Omniscient", "Mildly ominous"],
+    "stock": 0
   },
   {
     "id": "spooky-splash",
     "name": "Spooky Splash",
     "category": "Seasonal",
     "priceCents": 1699,
-    "tagline": "The ghost of rubber ducks past."
+    "tagline": "The ghost of rubber ducks past.",
+    "longDescription": "Nobody remembers buying Spooky Splash. It was simply there one October morning, floating faceup, glowing faintly, judging your grouting. It does not squeak so much as sigh. Keep it if you dare; the alternative is finding out where it goes when you throw it away.",
+    "personalityTraits": ["Haunting", "Glow-in-the-dark", "Uninvited"],
+    "stock": 8
   },
   {
     "id": "spring-chick",
     "name": "Spring Chick",
     "category": "Seasonal",
     "priceCents": 1099,
-    "tagline": "Technically a duck. Legally a chick. Emotionally both."
+    "tagline": "Technically a duck. Legally a chick. Emotionally both.",
+    "longDescription": "The Spring Chick exists in a joyful state of taxonomic confusion. It has the paperwork of a duck, the fluff of a chick, and the unshakeable optimism of something freshly hatched. It celebrates every bath like the first warm day of the year, because to the Spring Chick, it always is.",
+    "personalityTraits": ["Sunny", "Bouncy", "Legally ambiguous"],
+    "stock": 20
   }
 ]
