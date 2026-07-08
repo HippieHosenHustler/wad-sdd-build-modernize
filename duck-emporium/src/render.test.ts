@@ -14,6 +14,9 @@ const ducks: Duck[] = [
     category: "Classic",
     priceCents: 999,
     tagline: "The timeless original.",
+    longDescription: "The duck that started it all.",
+    personalityTraits: ["Dependable", "Unbothered"],
+    stock: 42,
   },
   {
     id: "pirate-pete",
@@ -21,6 +24,9 @@ const ducks: Duck[] = [
     category: "Adventure",
     priceCents: 1899,
     tagline: "Sails the seven bathtubs.",
+    longDescription: "Lost his leg to a loofah.",
+    personalityTraits: ["Swashbuckling"],
+    stock: 0,
   },
   {
     id: "debug-duck",
@@ -28,6 +34,9 @@ const ducks: Duck[] = [
     category: "Professions",
     priceCents: 1337,
     tagline: "Listens to your code problems.",
+    longDescription: "Judges your code silently.",
+    personalityTraits: ["Patient"],
+    stock: 15,
   },
 ];
 
@@ -95,6 +104,9 @@ describe("renderCatalogPage", () => {
       category: "Cl&ssic",
       priceCents: 100,
       tagline: `"quoted" & <b>bold</b>`,
+      longDescription: "harmless",
+      personalityTraits: ["Sneaky"],
+      stock: 1,
     };
     const page = renderCatalogPage([evil]);
     expect(page).not.toContain("<script>");

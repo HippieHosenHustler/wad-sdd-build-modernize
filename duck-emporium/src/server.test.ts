@@ -12,6 +12,9 @@ const fixtureDucks: Duck[] = [
     category: "Classic",
     priceCents: 999,
     tagline: "The timeless original.",
+    longDescription: "The duck that started it all.",
+    personalityTraits: ["Dependable", "Unbothered"],
+    stock: 42,
   },
   {
     id: "pirate-pete",
@@ -19,6 +22,9 @@ const fixtureDucks: Duck[] = [
     category: "Adventure",
     priceCents: 1899,
     tagline: "Sails the seven bathtubs.",
+    longDescription: "Lost his leg to a loofah.",
+    personalityTraits: ["Swashbuckling"],
+    stock: 0,
   },
 ];
 

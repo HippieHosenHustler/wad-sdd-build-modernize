@@ -6,11 +6,20 @@ export interface Duck {
   category: string;
   priceCents: number;
   tagline: string;
+  longDescription: string;
+  personalityTraits: string[];
+  stock: number;
 }
 
 export class CatalogError extends Error {}
 
-const STRING_FIELDS = ["id", "name", "category", "tagline"] as const;
+const STRING_FIELDS = [
+  "id",
+  "name",
+  "category",
+  "tagline",
+  "longDescription",
+] as const;
 
 function parseDuck(filePath: string, entry: unknown, index: number): Duck {
   const fail = (problem: string): never => {
@@ -40,12 +49,36 @@ function parseDuck(filePath: string, entry: unknown, index: number): Duck {
     fail(`has a negative "priceCents"`);
   }
 
+  const traits = record["personalityTraits"];
+  if (!Array.isArray(traits)) {
+    fail(`is missing required array field "personalityTraits"`);
+  }
+  if ((traits as unknown[]).length === 0) {
+    fail(`has an empty "personalityTraits" array`);
+  }
+  for (const trait of traits as unknown[]) {
+    if (typeof trait !== "string" || trait.trim() === "") {
+      fail(`has a non-string or empty "personalityTraits" entry`);
+    }
+  }
+
+  const stock = record["stock"];
+  if (typeof stock !== "number" || !Number.isInteger(stock)) {
+    fail(`is missing required integer field "stock"`);
+  }
+  if ((stock as number) < 0) {
+    fail(`has a negative "stock"`);
+  }
+
   return {
     id: record["id"] as string,
     name: record["name"] as string,
     category: record["category"] as string,
     priceCents: priceCents as number,
     tagline: record["tagline"] as string,
+    longDescription: record["longDescription"] as string,
+    personalityTraits: traits as string[],
+    stock: stock as number,
   };
 }
 
