@@ -6,5 +6,5 @@
 - User stories live in `../user-stories/`. Specs go in `specs/<story-id>/`.
 - Never edit `user-stories/**`.
 - Only edit files under `specs/**` when invoked through an `sdd-*` prompt.
-- Follow the workflow in `.github/prompts/sdd-*.prompt.md`.
+- Follow the workflow in `.claude/commands/sdd-*.md`.
 - Payments are MOCKED. Never integrate a real payment provider.
