@@ -134,3 +134,14 @@ describe("loadCatalog", () => {
     expectCatalogError(/duck at index 1 \("classic-yellow"\) has a duplicate id/);
   });
 });
+
+describe("shipped seed file", () => {
+  const realSeedPath = join(import.meta.dirname, "..", "data", "ducks.json");
+
+  it("loads and satisfies FR4: at least 10 ducks across at least 3 categories", () => {
+    const ducks = loadCatalog(realSeedPath);
+    expect(ducks.length).toBeGreaterThanOrEqual(10);
+    const categories = new Set(ducks.map((d) => d.category));
+    expect(categories.size).toBeGreaterThanOrEqual(3);
+  });
+});

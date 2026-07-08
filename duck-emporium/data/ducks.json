@@ -1,0 +1,86 @@
+[
+  {
+    "id": "classic-yellow",
+    "name": "Classic Yellow",
+    "category": "Classic",
+    "priceCents": 999,
+    "tagline": "The timeless original. Accept no substitutes."
+  },
+  {
+    "id": "classic-giant",
+    "name": "Big Bertha",
+    "category": "Classic",
+    "priceCents": 4999,
+    "tagline": "A duck so large it has its own gravitational pull."
+  },
+  {
+    "id": "classic-mini",
+    "name": "Mini Quack",
+    "category": "Classic",
+    "priceCents": 499,
+    "tagline": "Pocket-sized moral support."
+  },
+  {
+    "id": "pirate-pete",
+    "name": "Pirate Pete",
+    "category": "Adventure",
+    "priceCents": 1899,
+    "tagline": "Sails the seven bathtubs in search of soap doubloons."
+  },
+  {
+    "id": "astro-duck",
+    "name": "Astro Duck",
+    "category": "Adventure",
+    "priceCents": 2499,
+    "tagline": "One small paddle for duck, one giant splash for duckkind."
+  },
+  {
+    "id": "deep-sea-diva",
+    "name": "Deep Sea Diva",
+    "category": "Adventure",
+    "priceCents": 2199,
+    "tagline": "Certified for depths of up to one full bathtub."
+  },
+  {
+    "id": "debug-duck",
+    "name": "Debug Duck",
+    "category": "Professions",
+    "priceCents": 1337,
+    "tagline": "Listens to your code problems. Judges silently."
+  },
+  {
+    "id": "doctor-mallard",
+    "name": "Doctor Mallard",
+    "category": "Professions",
+    "priceCents": 1599,
+    "tagline": "Prescribes two bubble baths daily."
+  },
+  {
+    "id": "chef-canard",
+    "name": "Chef Canard",
+    "category": "Professions",
+    "priceCents": 1499,
+    "tagline": "His soup is famously all broth, no duck."
+  },
+  {
+    "id": "santa-quacks",
+    "name": "Santa Quacks",
+    "category": "Seasonal",
+    "priceCents": 1799,
+    "tagline": "He knows when you've been bathing."
+  },
+  {
+    "id": "spooky-splash",
+    "name": "Spooky Splash",
+    "category": "Seasonal",
+    "priceCents": 1699,
+    "tagline": "The ghost of rubber ducks past."
+  },
+  {
+    "id": "spring-chick",
+    "name": "Spring Chick",
+    "category": "Seasonal",
+    "priceCents": 1099,
+    "tagline": "Technically a duck. Legally a chick. Emotionally both."
+  }
+]
